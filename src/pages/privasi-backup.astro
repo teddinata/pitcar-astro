@@ -1,0 +1,45 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import PageHead from '~/components/livery/PageHead.astro';
+
+// Kebijakan privasi untuk aplikasi OAuth Google "pitcar-backup" (backup server ke Google Drive).
+// Alamat halaman ini terdaftar di Google Cloud Console, jadi jangan dihapus atau dipindah.
+const metadata = {
+  title: 'Kebijakan Privasi pitcar-backup',
+  description:
+    'Kebijakan privasi pitcar-backup, aplikasi internal Pitcar untuk menyimpan cadangan data server ke Google Drive.',
+  canonical: 'https://pitcar.co.id/privasi-backup',
+  robots: { index: false, follow: true },
+};
+---
+
+<Layout metadata={metadata}>
+  <PageHead
+    crumb="Privasi backup"
+    title="Kebijakan Privasi: pitcar-backup"
+    lead="pitcar-backup adalah aplikasi internal Pitcar untuk menyimpan cadangan data server ke Google Drive milik pengelola Pitcar. Aplikasi ini tidak ditujukan untuk umum."
+  />
+
+  <section class="lv-sec">
+    <div class="lv-wrap">
+      <div class="lv-prose">
+        <ul>
+          <li>Aplikasi hanya mengakses file yang dibuatnya sendiri di Google Drive, bukan file lain.</li>
+          <li>
+            File cadangan dienkripsi sebelum diunggah, dan cadangan harian dihapus setelah sekitar 30 hari. Salinan file
+            lampiran disimpan selama masih diperlukan.
+          </li>
+          <li>
+            Data dari Google Drive tidak dijual, tidak dibagikan kepada pihak lain, dan tidak dipakai untuk iklan.
+          </li>
+          <li>
+            Akses bisa dicabut kapan saja di
+            <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer"
+              >myaccount.google.com/permissions</a
+            >.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</Layout>
